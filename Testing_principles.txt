@@ -1,0 +1,19 @@
+Testing Priciples
+
+1. Testing shows the presence not the absence of defects.
+	if no defects are found testing cannot prove test object correctness.
+	cannot prove that system are no defects.
+2. Exhaustive testing is impossible.
+	it is not possible to test all possibilities, input and cases in the system, so only the most important and critical cases are tested.
+3. Early testing save time and mony.
+	
+	testing (static testing, dynamic testing) should statrt as early as possible in SDLC to detect defects
+4. Defects cluster together.
+	defects are usually found in specific parts on the system (units with more defects than other).
+5. Tests wear out.
+	Repeating the same tests become ineffective in detecting new defects and the tests miust be constantly updated.
+6. Testing is context dependent.
+	testing is done differently in different contexts.
+7. Absence of defects fallacy.
+	even if no defects are found the software is not considered successful if it does not meet user needs or requirments.
+	   
